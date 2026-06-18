@@ -1,0 +1,1 @@
+# NightCalm Hub\n\nStudents struggle to find anonymous, quick‑access stress relief tools during late‑night study hours.\n\n## Solution\nWebsite offers 5‑minute guided meditations, breathing exercises, and peer‑chat support available 24/7.\n\n## Stack\nNext.js, Tailwind CSS, Firebase
