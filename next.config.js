@@ -1,0 +1,1 @@
+/** @type {import('next').NextConfig} */\nconst nextConfig = {\n  reactStrictMode: true,\n  // Tailwind CDN is handled via globals.css or head, no extra config needed\n};\n\nmodule.exports = nextConfig;
